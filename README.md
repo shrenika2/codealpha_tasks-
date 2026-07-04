@@ -1,24 +1,47 @@
-# Student Grade Tracker
+# CodeAlpha Internship Tasks
 
-A modern, visually stunning desktop GUI application built using Java Swing (JDK 21+) to input, manage, and analyze student grades. The application features a sleek dark theme inspired by the Catppuccin Mocha palette, featuring clean typography, custom rounded widgets, real-time analytics cards, search filtering, and summary report exporting.
+A collection of premium desktop GUI applications built using standard Java Swing (JDK 21+) for the CodeAlpha Software Development Internship. 
+
+All applications are styled with a modern dark theme inspired by the **Catppuccin Mocha** palette, featuring clean typography, custom rounded layout widgets, and interactive component states.
 
 ---
 
-## ✨ Features
+## 📂 Project Directory Structure
 
-- **Grade & Student Management (CRUD)**: Easily add new students, update existing student names/scores, and remove entries. Includes input validation to ensure score bounds are `0 - 100`.
-- **Real-Time Analytics Dashboard**:
-  - **Total Students**: Total student records tracked.
-  - **Class Average**: Dynamic average percentage score recalculation with letter grade mapping.
-  - **Highest Score**: Highlights the top-performing student.
-  - **Lowest Score**: Highlights students needing additional academic assistance.
-- **Modern Dark UI Design**:
-  - Zebra-striped custom `JTable` with padded cells.
-  - Grade distribution highlights (A, B, C, D, F color-coded cell tags).
-  - Modern input fields with focus indicators and hover-animated buttons.
-- **Live Search**: Instantly filter table rows by typing in the search bar.
-- **Export Summary Report**: Generates and saves a detailed text summary report of the class data (overall stats, grade distribution, and formatted student logs) to the local filesystem.
-- **Demo Data Loader**: Pre-populate the app with mock records to preview dashboard stats immediately.
+- **[GradeTrackerApp.java](GradeTrackerApp.java)**: Source code for the Student Grade Tracker GUI.
+- **[ChatbotApp.java](ChatbotApp.java)**: Source code for the AI Interactive Chatbot GUI.
+- **[chatbot_knowledge.txt](chatbot_knowledge.txt)**: Local serialized database storing chatbot brain knowledge FAQ pairs.
+- **[.gitignore](.gitignore)**: Excludes compiled Java binary `.class` files from git version control.
+
+---
+
+## 📊 Task 1: Student Grade Tracker
+
+An interactive dashboard that helps teachers input and track student grades, displaying real-time analytics.
+
+### ✨ Features
+- **Grade & Student CRUD**: Add, update, and delete student records. Input fields validate numeric scores (range: `0 - 100`).
+- **Live Statistics Cards**: Dynamic recalculation of the total student count, class average grade (with letter grade representation), top performer, and lowest performer.
+- **Zebra-Striped custom JTable**: Padded table cells with color-coded badges indicating letter grades:
+  - **A** (Green), **B** (Blue), **C** (Yellow), **D** (Orange), **F** (Red).
+- **Search Bar Filter**: Type in the top-right search box to filter student names dynamically.
+- **Export Summary**: Generates and saves a detailed text summary report of the class statistics and grade distribution to the filesystem.
+- **Demo Data Loader**: Populate the application instantly with mock student data.
+
+---
+
+## 🤖 Task 3: Artificial Intelligence Chatbot
+
+An interactive chat application featuring a hybrid NLP engine (TF-IDF Similarity + Rule-Based parsing) and dynamic training options.
+
+### ✨ Features
+- **Hybrid Chat Engine**:
+  - **Rule-Based heuristics**: Handles greetings, feelings, jokes, and local time/date commands via regex matches.
+  - **TF-IDF + Cosine Similarity Vector Space**: Preprocesses text (lowercase, tokenization, stop-words filtering, suffix stemming), calculates term frequency-inverse document frequency vectors, and uses Cosine Similarity to find the best matching question in the FAQ database.
+- **Interactive Training**: Add new FAQ pairs via the side panel to dynamically expand the bot's knowledge base. The bot immediately retrains and updates.
+- **Modern Message Bubble UI**: Scrollable message log with right-aligned blue bubbles for the user and left-aligned slate gray bubbles for the bot.
+- **Quick Suggestions**: Buttons for testing common questions with a single click.
+- **Persistent Knowledge Base**: Loads and saves trained FAQs from a local file (`chatbot_knowledge.txt`) so training is preserved across runs.
 
 ---
 
@@ -31,26 +54,24 @@ A modern, visually stunning desktop GUI application built using Java Swing (JDK 
 
 ## 🚀 Getting Started
 
-### 1. Compile the Application
-Open a terminal in the project directory (`d:\CodeAlpha`) and compile the source code:
-```bash
-javac GradeTrackerApp.java
-```
+### Task 1: Student Grade Tracker
 
-### 2. Run the Application
-Start the desktop interface:
-```bash
-java GradeTrackerApp
-```
+1. **Compile**:
+   ```bash
+   javac GradeTrackerApp.java
+   ```
+2. **Run**:
+   ```bash
+   java GradeTrackerApp
+   ```
 
----
+### Task 3: Artificial Intelligence Chatbot
 
-## 📂 Project Structure
-
-- **[GradeTrackerApp.java](GradeTrackerApp.java)**: Core Java application containing:
-  - Main application window, layout systems, and action event listeners.
-  - **`Student`**: Data model representing name, ID, score, and letter grade calculation.
-  - **`GradeManager`**: Handles student storage arrays and mathematical calculations.
-  - **Custom GUI Widgets**: Includes `RoundedPanel`, `StatCard`, `ModernTextField`, `ModernButton`, and `StudentTableRenderer`.
-- **[.gitignore](.gitignore)**: Excludes compiled Java binary `.class` files from version control.
-- **[README.md](README.md)**: Project documentation (this file).
+1. **Compile**:
+   ```bash
+   javac ChatbotApp.java
+   ```
+2. **Run**:
+   ```bash
+   java ChatbotApp
+   ```
