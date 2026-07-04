@@ -9,7 +9,9 @@ All applications are styled with a modern dark theme inspired by the **Catppucci
 ## 📂 Project Directory Structure
 
 - **[GradeTrackerApp.java](GradeTrackerApp.java)**: Source code for the Student Grade Tracker GUI.
+- **[StockTradingApp.java](StockTradingApp.java)**: Source code for the Stock Trading Platform GUI.
 - **[ChatbotApp.java](ChatbotApp.java)**: Source code for the AI Interactive Chatbot GUI.
+- **[HotelReservationApp.java](HotelReservationApp.java)**: Source code for the Hotel Reservation System GUI.
 - **[chatbot_knowledge.txt](chatbot_knowledge.txt)**: Local serialized database storing chatbot brain knowledge FAQ pairs.
 - **[.gitignore](.gitignore)**: Excludes compiled Java binary `.class` files from git version control.
 
@@ -28,6 +30,32 @@ An interactive dashboard that helps teachers input and track student grades, dis
 - **Export Summary**: Generates and saves a detailed text summary report of the class statistics and grade distribution to the filesystem.
 - **Demo Data Loader**: Populate the application instantly with mock student data.
 
+### 🚀 Execution
+```bash
+javac GradeTrackerApp.java
+java GradeTrackerApp
+```
+
+---
+
+## 📈 Task 2: Stock Trading Platform
+
+A desktop simulator modeling a real-time stock trading environment, enabling users to manage holdings, execute mock orders, and monitor returns.
+
+### ✨ Features
+- **Live Price Simulator**: Background Swing Timer updates market prices every 3 seconds using a random walk model. Prices blink green/red on shifts.
+- **Full Portfolio Tracker**: Live recalculations of Portfolio Net Worth, Available Cash, Invested Value, and Profit/Loss (P&L%).
+- **Holdings Management**: Monitor average cost basis, market valuation, and return percentages per stock.
+- **Order Ticket Panel**: Instant trade tickets (BUY/SELL) with validation checking cash affordability and stock quantities.
+- **Transaction Logs**: Audit logs capturing trade timestamp events.
+- **Persistence**: Auto-saves and loads portfolio state from `portfolio_data.txt`.
+
+### 🚀 Execution
+```bash
+javac StockTradingApp.java
+java StockTradingApp
+```
+
 ---
 
 ## 🤖 Task 3: Artificial Intelligence Chatbot
@@ -43,35 +71,35 @@ An interactive chat application featuring a hybrid NLP engine (TF-IDF Similarity
 - **Quick Suggestions**: Buttons for testing common questions with a single click.
 - **Persistent Knowledge Base**: Loads and saves trained FAQs from a local file (`chatbot_knowledge.txt`) so training is preserved across runs.
 
+### 🚀 Execution
+```bash
+javac ChatbotApp.java
+java ChatbotApp
+```
+
+---
+
+## 🏨 Task 4: Hotel Reservation System
+
+A desktop resort manager enabling users to filter room inventories, check availability, book rooms, simulate card payments, and manage cancellations.
+
+### ✨ Features
+- **Room Search & Filters**: Live filter rooms by Category (Standard, Deluxe, Suite) and Status (Available, Booked).
+- **Simulated Payment Gateway**: Custom secure checkout checkout modal enforcing credit card formats and CVV numbers with process load bar animation.
+- **Occupancy & Revenue Metrics**: Dashboards displaying occupied room counts, hotel occupancy rates (%), and total generated revenue.
+- **Active Reservations Tab**: List of active reservations with check-in, nights, and total cost details.
+- **Cancellation**: One-click booking cancellations releasing rooms back to inventory.
+- **Persistence**: Auto-saves and loads room inventory states and bookings from `hotel_data.txt`.
+
+### 🚀 Execution
+```bash
+javac HotelReservationApp.java
+java HotelReservationApp
+```
+
 ---
 
 ## 🛠️ Prerequisites
 
 - **Java SE Development Kit (JDK) 21** or higher.
 - A terminal or command-line interface.
-
----
-
-## 🚀 Getting Started
-
-### Task 1: Student Grade Tracker
-
-1. **Compile**:
-   ```bash
-   javac GradeTrackerApp.java
-   ```
-2. **Run**:
-   ```bash
-   java GradeTrackerApp
-   ```
-
-### Task 3: Artificial Intelligence Chatbot
-
-1. **Compile**:
-   ```bash
-   javac ChatbotApp.java
-   ```
-2. **Run**:
-   ```bash
-   java ChatbotApp
-   ```
